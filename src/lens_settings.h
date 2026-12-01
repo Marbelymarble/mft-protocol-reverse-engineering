@@ -6,9 +6,9 @@ namespace lens {
 
 enum class FocusMode { Manual, Autofocus };
 
-constexpr char name[] = "Manual 28mm";
+constexpr char name[] = "Porst 28mm";
 constexpr bool useCustomMetadata = true;
-// Start with captured data while checking the G1's metadata mapping.
+// Use the donor startup profile and aperture by default.
 constexpr bool useCustomStartupProfile = false;
 constexpr bool useCustomApertureAtBoot = false;
 constexpr uint16_t focalLengthMm = 28;
